@@ -1,227 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The newsletter | Revenue Funnels Online</title>
-<meta name="description" content="Stories, strategy and storytelling for small business owners who want their work seen by more of the right people. Free, straight to your inbox.">
-<meta property="og:title" content="The newsletter | Revenue Funnels Online">
-<meta property="og:description" content="Stories, strategy and storytelling for small business owners who want their work seen by more of the right people. Free, straight to your inbox.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Stories, strategy and the words to get you found. A free newsletter for small business owners.">
+<meta name="theme-color" content="#e0005a">
+<title>The Newsletter | Revenue Funnels Online</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--paper:#F2EEE6;--peri:#AEC1DB;--peri-deep:#43648F;--ink:#2B2F38;--ink-soft:#5A5F69;--white:#fff;--footer:#262A32;--line:rgba(43,47,56,.14);--line-strong:rgba(43,47,56,.24)}
-  *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-  body{background:var(--paper);color:var(--ink);font-family:"Montserrat",-apple-system,Segoe UI,sans-serif;font-size:17.5px;line-height:1.72;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-  a{color:inherit}img{max-width:100%;display:block}
-  .wrap{width:min(1100px,100% - 48px);margin-inline:auto}.wrap.narrow{max-width:760px}
-  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.1;color:var(--ink)}
-  h2{font-size:clamp(30px,4.6vw,48px);margin-bottom:22px}h3{font-size:clamp(20px,2.5vw,25px);line-height:1.16}
-  .em{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:var(--peri-deep)}
-  p{margin-bottom:18px;max-width:64ch}p:last-child{margin-bottom:0}strong{font-weight:600;color:var(--ink)}
-  .lede{font-size:clamp(19px,2.3vw,23px);line-height:1.55}
-  .chip{display:inline-block;color:var(--peri-deep);font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
-  .section--alt .chip,.hero .chip{color:var(--ink)}.section--blue .chip{color:rgba(255,255,255,.9)}
-  .star{display:block;margin:0 auto}.star svg{width:26px;height:26px;fill:var(--ink)}
-  .section{padding:88px 0;border-top:1px solid var(--line)}
-  .section--alt{background:var(--peri);border-top-color:rgba(43,47,56,.08)}
-  .section--blue{background:var(--peri-deep);color:#fff;border-top:none}
-  .section--tight{padding:60px 0}
-  .topbar{padding:22px 0}.brandmark{font-family:"Playfair Display",serif;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink)}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--peri-deep);color:#fff;text-decoration:none;font-family:"Montserrat";font-weight:600;font-size:15px;padding:16px 28px;border-radius:3px;border:1px solid var(--peri-deep);cursor:pointer;transition:transform .18s,background .2s}
-  .btn:hover{background:#37547A;transform:translateY(-2px)}
-  .btn--ghost{background:transparent;color:var(--peri-deep)}.btn--ghost:hover{background:rgba(67,100,143,.08)}
-  .btn--cream{background:var(--paper);color:var(--ink);border-color:var(--paper)}.btn--cream:hover{background:#fff}
-  .btn .arr{font-weight:700}
-  .cta-group{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-  .hero{position:relative;overflow:hidden;background:var(--peri);padding:88px 0 96px;text-align:center}
-  .hero__circle{position:absolute;left:50%;top:52%;width:660px;height:660px;transform:translate(-50%,-50%);border:1px solid rgba(43,47,56,.26);border-radius:50%;pointer-events:none}
-  .hero__in{position:relative}
-  .hero h1{font-size:clamp(38px,5.8vw,64px);line-height:1.06;max-width:17ch;margin:0 auto 22px}
-  .hero .sub{font-size:clamp(18px,2.3vw,22px);color:rgba(43,47,56,.85);max-width:46ch;margin:0 auto}
-  .hero .cta-group,.center .cta-group{justify-content:center}
-  .hero .star{margin-top:30px}
-  .center{text-align:center}.center p,.center h2{margin-inline:auto}
-  .price{margin-top:16px;font-size:14px;color:rgba(43,47,56,.75)}.price b{color:var(--ink);font-weight:600}
-  .list{list-style:none;display:grid;gap:16px;margin-top:8px;max-width:780px}
-  .list li{position:relative;padding-left:34px;font-size:18px;line-height:1.5}
-  .list--pain li::before{content:"";position:absolute;left:0;top:.62em;width:18px;height:2px;background:var(--peri-deep)}
-  .list--want li::before{content:"\2192";position:absolute;left:0;top:0;font-family:"Montserrat";color:var(--peri-deep);font-weight:700}
-  .section--alt .list--pain li::before{background:var(--ink)}.section--alt .list--want li::before{color:var(--ink)}
-  .closer{margin-top:28px;font-size:clamp(19px,2.3vw,23px);font-weight:500;max-width:52ch}
-  .deliver{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-  .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--peri-deep);border-radius:4px;padding:28px 26px 30px;box-shadow:0 12px 30px -22px rgba(43,47,56,.45)}
-  .card .n{font-family:"Playfair Display",serif;font-weight:700;font-size:26px;color:var(--peri-deep);display:block;margin-bottom:12px}
-  .card h3{margin-bottom:12px}.card p{font-size:16px;line-height:1.58;color:var(--ink-soft)}
-  .stat .big{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(42px,5vw,56px);color:var(--peri-deep);line-height:1;display:block;margin-bottom:12px}
-  .stat p{font-size:16.5px;color:var(--ink);margin-bottom:12px}.stat .who{font-size:13px;font-weight:600;color:var(--ink-soft);margin:0}
-  .case__grid{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
-  .case__photo{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:6px solid var(--white);box-shadow:0 24px 50px -26px rgba(43,47,56,.5)}
-  .case__cap{margin-top:12px;font-size:12.5px;color:var(--ink-soft);text-align:center}
-  .case blockquote{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:20px;line-height:1.5;color:var(--ink);border-left:3px solid var(--peri-deep);padding-left:22px;margin:26px 0 0;max-width:60ch}
-  .case .cite{display:block;margin-top:12px;font-family:"Montserrat";font-style:normal;font-size:13px;font-weight:600;color:var(--peri-deep)}
-  .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-  .tcard{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px 26px;box-shadow:0 12px 30px -22px rgba(43,47,56,.4)}
-  .tcard blockquote{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:17.5px;line-height:1.55;color:var(--ink);margin-bottom:18px}
-  .tcard .who{font-size:13px;font-weight:600;color:var(--peri-deep)}.tcard .role{display:block;font-weight:400;color:var(--ink-soft);font-size:12px;margin-top:2px}
-  .about{display:grid;grid-template-columns:260px 1fr;gap:52px;align-items:center}
-  .about__photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid var(--white);box-shadow:0 22px 50px -26px rgba(43,47,56,.55)}
-  .pull{max-width:780px;margin:0 auto;text-align:center}
-  .pull q{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:clamp(21px,2.9vw,30px);line-height:1.35;color:var(--ink);quotes:none}
-  .pull .cite{display:block;margin-top:16px;font-size:13px;font-weight:600;color:var(--peri-deep)}
-  .steps{margin-top:40px;max-width:820px}
-  .step{display:grid;grid-template-columns:58px 1fr;gap:24px;padding-bottom:30px;position:relative}
-  .step:not(:last-child)::after{content:"";position:absolute;left:28px;top:52px;bottom:2px;width:1.5px;background:var(--line-strong)}
-  .step__n{font-family:"Playfair Display",serif;font-weight:700;font-size:21px;width:56px;height:56px;border:1.5px solid var(--peri-deep);border-radius:50%;display:grid;place-items:center;color:var(--peri-deep);background:var(--paper);z-index:1}
-  .section--alt .step__n{background:var(--peri)}
-  .step__b h3{font-size:19px;margin-bottom:7px}.step__b p{font-size:16.5px;color:var(--ink-soft);margin-bottom:0}
-  .section--alt .step__b p{color:rgba(43,47,56,.82)}
-  .guarantee{background:#fff;border:1px solid var(--line);border-left:3px solid var(--peri-deep);border-radius:4px;padding:26px 28px;max-width:720px;margin-top:8px}
-  .guarantee h3{font-size:20px;margin-bottom:8px}.guarantee p{color:var(--ink-soft);font-size:16.5px;margin:0}
-  .buy .amount{font-family:"Playfair Display",serif;font-size:clamp(40px,6vw,60px);color:#fff;line-height:1;margin:6px 0}
-  .buy .note{color:rgba(255,255,255,.85);max-width:44ch;margin:0 auto 4px}
-  .buy .micro{margin-top:14px;font-size:13px;color:rgba(255,255,255,.75)}
-  .faq{margin-top:34px;max-width:840px}
-  .faq details{border-bottom:1px solid var(--line);padding:6px 0}
-  .faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;position:relative;font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(18px,2.1vw,22px)}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:"Montserrat";font-size:26px;color:var(--peri-deep)}
-  .faq details[open] summary::after{content:"\2013"}.faq .ans{padding:0 0 24px;color:var(--ink-soft);font-size:17px}
-  .ud-form{max-width:520px;margin:0 auto}
-  .ud-form .ud-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .ud-form input.form-control{width:100%;background:#fff;border:1px solid var(--line-strong);color:var(--ink);font-family:"Montserrat";font-size:16px;padding:15px 16px;border-radius:3px}
-  .ud-form input.form-control::placeholder{color:var(--ink-soft)}
-  .ud-form input.form-control:focus-visible{outline:2px solid var(--peri-deep);outline-offset:1px;border-color:var(--peri-deep)}
-  .ud-form .ml-form-embedSubmit{margin-top:14px}
-  .ud-form .ud-spin{display:inline-block;width:16px;height:16px;border-radius:50%;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;animation:sp 1s linear infinite;vertical-align:middle}
-  @keyframes sp{to{transform:rotate(360deg)}}
-  .ud-form .ml-error input{border-color:#c0392b!important}
-  .ud-success{background:#fff;border:1px solid var(--line-strong);border-left:3px solid var(--peri-deep);border-radius:4px;padding:24px 26px;max-width:520px;margin:0 auto;text-align:left}
-  .ud-success h3{font-size:21px;margin-bottom:8px}.ud-success p{color:var(--ink-soft);margin:0}
-  .ud-perms{margin:14px auto 0;font-size:12.5px;line-height:1.5;color:rgba(43,47,56,.7);max-width:48ch}
-  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-  .nlist{list-style:none;display:grid;gap:26px;margin-top:8px;max-width:800px}
-  .nlist li{display:grid;grid-template-columns:52px 1fr;gap:20px;align-items:start}
-  .nlist .ico{width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;font-family:"Playfair Display",serif;font-weight:700;font-size:20px;display:grid;place-items:center}
-  .nlist h3{font-size:20px;margin-bottom:6px}.nlist p{font-size:16.5px;color:rgba(43,47,56,.82);margin:0;max-width:56ch}
-  .footer{background:var(--footer);color:rgba(255,255,255,.66);padding:52px 0}
-  .footer a{color:var(--peri);text-decoration:none}.footer a:hover{text-decoration:underline;color:#CDD8E8}
-  .footer .row{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;align-items:center}
-  .footer .meta{font-size:12.5px;color:rgba(255,255,255,.5)}
-  .footer .links{font-size:13px;display:flex;gap:22px;flex-wrap:wrap}
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-  @media (max-width:900px){
-    body{font-size:17px}.section{padding:66px 0}.hero{padding:66px 0 74px}.hero__circle{width:440px;height:440px}
-    .deliver,.tgrid{grid-template-columns:1fr;gap:18px}
-    .case__grid{grid-template-columns:1fr;gap:24px}.case__photo{max-width:260px;margin:0 auto}
-    .about{grid-template-columns:1fr;gap:26px}.about__photo{max-width:220px;margin:0 auto}
-    .ud-form .ud-row{grid-template-columns:1fr}.nlist li{grid-template-columns:44px 1fr;gap:16px}
-  }
-  @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.reveal{opacity:1;transform:none;transition:none}.ud-spin{animation:none}}
+:root{--pink:#e0005a;--pinkdark:#a90043;--blush:#ffe0ec;--ivory:#faf6f0;--paper:#fffdfa;--ink:#211e20;--muted:#716b6b;--black:#171518;--gold:#c5a16b;--serif:'DM Serif Display',Georgia,serif;--sans:'Manrope',Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.7 var(--sans)}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+.topbar{background:var(--black);border-bottom:1px solid #6d5737;padding:18px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{color:var(--ivory);text-decoration:none;font-weight:800;letter-spacing:.08em;font-size:.85rem}
+.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{color:#f8eee8;text-decoration:none;font-size:.82rem;font-weight:700}
+.navlinks a:hover{color:var(--gold)}
+main{min-height:calc(100vh - 150px);display:grid;place-items:center;padding:76px 0 90px}
+.newsletter{width:min(900px,100%);background:var(--paper);border:1px solid rgba(197,161,107,.55);box-shadow:14px 14px 0 var(--blush);display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden}
+.copy{padding:clamp(34px,6vw,76px);display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;color:var(--pink);font-weight:800;margin:0 0 22px}
+h1{font:clamp(2.7rem,5vw,4.7rem)/1.04 var(--serif);letter-spacing:-.035em;margin:0 0 24px;color:var(--black)}
+h1 em{color:var(--pink);font-weight:400}
+.intro{font-size:1.05rem;line-height:1.8;color:var(--muted);max-width:36rem;margin:0}
+.form-panel{background:var(--black);color:var(--ivory);padding:clamp(30px,5vw,58px);display:flex;flex-direction:column;justify-content:center}
+.form-kicker{font:italic 1.35rem var(--serif);color:var(--gold);margin:0 0 22px}
+.ml-form-embedContainer{width:100%}
+.ml-form-embedContainer form{margin:0}
+.ml-form-embedContainer input{width:100%;padding:16px 15px;margin:0 0 13px;border:1px solid #665d60;border-radius:2px;background:#fffdfa;color:var(--black);font:500 .95rem var(--sans)}
+.ml-form-embedContainer input:focus{outline:2px solid var(--gold);outline-offset:2px}
+.ml-form-embedSubmit button{width:100%;border:0;border-radius:2px;background:var(--pink);color:white;padding:16px 20px;font:800 .9rem var(--sans);cursor:pointer;transition:background .2s}
+.ml-form-embedSubmit button:hover{background:var(--pinkdark)}
+.privacy{font-size:.72rem;line-height:1.65;color:#c9c0c2;margin:16px 0 0}
+.privacy a{color:var(--gold)}
+.success{display:none;padding:18px 0;color:var(--ivory)}
+.success h2{font:2rem var(--serif);margin:0 0 8px;color:var(--gold)}
+.footer{background:var(--black);color:#c9c0c2;padding:22px 0;font-size:.75rem}
+.footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.footer a{color:var(--gold);text-decoration:none}
+@media(max-width:720px){.newsletter{grid-template-columns:1fr}.copy{padding:38px 28px}.form-panel{padding:34px 28px}.navlinks{gap:13px}.navlinks a{font-size:.72rem}.brand{font-size:.72rem}main{padding:44px 0 58px}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><a class="brandmark" href="index.html">Revenue Funnels Online</a></div></div>
-
-<header class="hero" id="subscribe">
-  <div class="hero__circle" style="width:620px;height:620px;top:50%"></div>
-  <div class="wrap hero__in">
-    <span class="chip">The newsletter</span>
-    <h1>Stories, strategy and the words to <span class="em">get you found.</span></h1>
-    <p class="sub" style="margin-bottom:30px">A free newsletter for small business owners who want more of the right people to see their work, and pay for it.</p>
-
-    <div id="mlb2-39143173" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-39143173 ud-form">
-      <div class="ml-form-embedBody row-form">
-        <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2230001/forms/183270372731258074/subscribe" data-code="" method="post" target="_blank">
-          <div class="ml-form-formContent">
-            <div class="ud-row">
-              <div class="ml-field-group ml-field-name"><input aria-label="name" type="text" class="form-control" name="fields[name]" placeholder="Your name" autocomplete="given-name"></div>
-              <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required"><input aria-label="email" aria-required="true" type="email" class="form-control" name="fields[email]" placeholder="you@yourbusiness.com" autocomplete="email"></div>
-            </div>
-          </div>
-          <input type="hidden" name="ml-submit" value="1">
-          <input type="hidden" name="anticsrf" value="true">
-          <div class="ml-form-embedSubmit">
-            <button type="submit" class="primary btn">Subscribe, it's free <span class="arr">&rarr;</span></button>
-            <button disabled="disabled" style="display:none;" type="button" class="loading btn"><span class="ud-spin"></span><span class="sr-only">Loading...</span></button>
-          </div>
-        </form>
-      </div>
-      <div class="ml-form-successBody row-success" style="display:none">
-        <div class="ud-success"><h3>You're in.</h3><p>Keep an eye on your inbox, your first issue is on its way.</p></div>
-      </div>
-    </div>
-    <p class="ud-perms">No spam, ever. Unsubscribe any time. By subscribing you agree your information will be processed in line with our Privacy Policy.</p>
-  </div>
-</header>
-
-<section class="section section--tight">
-  <div class="wrap narrow reveal">
-    <p class="lede">Most marketing advice is written for people with a big team and a big budget. This isn't that.</p>
-    <p>Every issue is written for small business owners who are brilliant at what they do, short on time, and ready for more of the right people to find out about it.</p>
-  </div>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="index.html">REVENUE FUNNELS <span>ONLINE</span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="index.html">Home</a><a href="audit.html">The Buyability Audit</a><a href="newsletter.html">Newsletter</a></nav>
+</div></header>
+<main><div class="wrap">
+<section class="newsletter">
+<div class="copy">
+<p class="eyebrow">The newsletter</p>
+<h1>Stories, strategy and the words to <em>get you found.</em></h1>
+<p class="intro">A free newsletter for small business owners who want more of the right people to see their work, and pay for it.</p>
+</div>
+<div class="form-panel">
+<p class="form-kicker">A little more visibility. A lot more clarity.</p>
+<div id="mlb2-39143173" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-39143173">
+<div class="ml-form-embedWrapper">
+<div class="ml-form-embedBody row-form">
+<form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2230001/forms/183270372731258074/subscribe" method="post" target="_blank">
+<input aria-label="Name" type="text" name="fields[name]" placeholder="Name" autocomplete="given-name">
+<input aria-label="Email" aria-required="true" required type="email" name="fields[email]" placeholder="Email address" autocomplete="email">
+<input type="hidden" name="ml-submit" value="1">
+<div class="ml-form-embedSubmit"><button type="submit" class="primary">Subscribe, it's free <span aria-hidden="true">→</span></button></div>
+<input type="hidden" name="anticsrf" value="true">
+</form>
+</div>
+<div class="success row-success" role="status"><h2>You're in!</h2><p>Please check your inbox to confirm your subscription.</p></div>
+</div>
+</div>
+<p class="privacy">No spam, ever. Unsubscribe any time. By subscribing you agree your information will be processed in line with our Privacy Policy.</p>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap reveal">
-    <span class="chip">What's inside</span>
-    <h2>Every issue, <span class="em">three things.</span></h2>
-    <ul class="nlist">
-      <li><div class="ico">1</div><div><h3>Real stories of small businesses getting seen and paid</h3><p>What's actually working for businesses like yours, told plainly, with the detail that makes it useful rather than inspirational fluff.</p></div></li>
-      <li><div class="ico">2</div><div><h3>Strategies to grow your visibility and revenue</h3><p>Simple, practical moves for getting your messaging, your proof and your funnel working together, so growth stops depending on how much energy you have this week.</p></div></li>
-      <li><div class="ico">3</div><div><h3>How to tell stories that hook your audience</h3><p>The craft of turning what you already do well into words that make someone stop, read and want to know more, in your own voice.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap reveal">
-    <div class="pull">
-      <q>You don't need to find the words. That's my job. I just need enough raw material from you to find them accurately.</q>
-      <span class="cite">The thinking behind every issue</span>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt">
-  <div class="wrap narrow reveal">
-    <span class="chip">Who this is for</span>
-    <h2>If this sounds like you, <span class="em">you're in the right place.</span></h2>
-    <p>Social media and visibility experts. Small theatre companies and performers. Creatives and course creators. Tech tool founders who need more sign-ups. Any small business owner with great work and not enough eyes on it.</p>
-  </div>
-</section>
-
-<section class="section section--blue center">
-  <div class="wrap narrow reveal">
-    <span class="chip">Join in</span>
-    <h2 style="color:#fff">Let's make your work <span class="em" style="color:#fff">findable and profitable.</span></h2>
-    <p style="color:rgba(255,255,255,.9)">Stories, strategy and storytelling for small business owners. Free, straight to your inbox.</p>
-    <div class="cta-group"><a class="btn btn--cream" href="#subscribe">Subscribe, it's free <span class="arr">&rarr;</span></a></div>
-  </div>
-</section>
-<footer class="footer">
-  <div class="wrap">
-    <p style="margin-bottom:26px;max-width:48ch">Rather say hello first? <a href="https://www.linkedin.com/in/katyprodromou">Find me on LinkedIn</a> or email <a href="mailto:katy@revenuefunnels.online">katy@revenuefunnels.online</a></p>
-    <div class="row">
-      <span class="meta">&copy; 2026 Revenue Funnels Online</span>
-      <span class="links"><a href="index.html">Home</a><a href="audit.html">The Visibility Audit</a><a href="newsletter.html">Newsletter</a></span>
-    </div>
-  </div>
-</footer>
-<script>
-  (function(){
-    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var els=document.querySelectorAll('.reveal');
-    if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){io.observe(e)});
-  })();
-</script>
-<script>
-  function ml_webform_success_39143173(){var $=ml_jQuery||jQuery;$('.ml-subscribe-form-39143173 .row-success').show();$('.ml-subscribe-form-39143173 .row-form').hide();}
-</script>
+</div></main>
+<footer class="footer"><div class="wrap"><span>© Revenue Funnels Online</span><span><a href="index.html">Home</a> · <a href="audit.html">The Buyability Audit</a> · <a href="newsletter.html">Newsletter</a></span></div></footer>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?vb397d78ebaa8a0f631d35384c46d781b" type="text/javascript"></script>
-<script>fetch("https://assets.mailerlite.com/jsonp/2230001/forms/183270372731258074/takel")</script>
-</body>
-</html>
+<script>
+function ml_webform_success_39143173() {
+  var $ = ml_jQuery || jQuery;
+  $('.ml-subscribe-form-39143173 .row-success').show();
+  $('.ml-subscribe-form-39143173 .row-form').hide();
+}
+fetch("https://assets.mailerlite.com/jsonp/2230001/forms/183270372731258074/takel");
+</script>
+</body></html>
